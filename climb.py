@@ -1,0 +1,29 @@
+#https://reeborg.ca/reeborg.html?lang=en&mode=python&menu=worlds%2Fmenus%2Freeborg_intro_en.json&name=Hurdle%204&url=worlds%2Ftutorial_en%2Fhurdle4.json
+
+#This programe can climb all walls I think.
+
+
+
+# def turn_right():
+#     turn_left()
+#     turn_left()
+#     turn_left()
+    
+# def climb():
+#     while not front_is_clear():
+#         turn_left()
+#         move()
+#         turn_right()
+# def down():
+#     move()
+#     turn_right()
+#     while front_is_clear():
+#         move()
+#     if not front_is_clear():
+#         turn_left()
+# while not at_goal():
+#     if front_is_clear():
+#         move()
+#     else:
+#         climb()
+#         down()
